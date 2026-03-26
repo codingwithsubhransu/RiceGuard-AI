@@ -96,8 +96,8 @@ __pycache__/
 *$py.class
 
 # Models
-*.keras
-*.h5
+# *.keras (commented out to allow the custom model)
+# *.h5
 *.hdf5
 *.pt
 *.pth
